@@ -417,6 +417,27 @@ Guide di riferimento:
 
 ---
 
+## Suddivisione preliminare: <br> **block-level** vs. **inline-level** elements
+
+I vari elementi con cui poter strutturare un documento HTML possono essere divisi in due macro-categorie:
+
+{{% multicol class="gap-3" %}}
+{{% col class="bg-warning-subtle border border-2 border-black rounded-5 pb-5 px-5 pt-3" %}}
+#### Elementi **BLOCK-LEVEL**
+Utilizzati per strutturare sezioni grandi, paragrafi o blocchi di contenuti.
+- **by default**: ogni elemento *manda a capo* il flusso degli elementi successivi
+- `<p>`, `<h1>`-`<h6>`, `<div>`, `<ul>`
+{{% /col %}}
+{{% col class="bg-warning-subtle border border-2 border-black rounded-5 pb-5 px-5 pt-3" %}}
+#### Elementi **INLINE-LEVEL**
+Utilizzati per rivestire del testo, caratteri e aggiungere significato semantico.
+- **by default**: ogni elemento di questa categoria *mantiene intatto* il flusso degli elementi successivi
+- `<span>`, `<a>`, `<em>`, `<strong>`
+{{% /col %}}
+{{% /multicol %}}
+
+---
+
 ### `<p>` - Basic HTML / 1
 
 Con il tag `<p>` rappresentiamo un **paragrafo** (*p — paragraph*, in inglese)
@@ -657,11 +678,11 @@ Con `<ul>`, `<ol>` (esisterebbe anche `<dl>`, qui non approfondito) rappresentia
 <br>
 
 {{% multicol class="d-flex gap-2" %}}
-{{% col class="border border-warning border-5 rounded flex-grow"%}}
+{{% col class="bg-warning-subtle border border-black border-3 rounded flex-grow" %}}
 #### `<li>` - List Item
 Singolo elemento di una lista. Va sempre usato come figlio diretto di un tag `<ul>`/`<ol>`. 
 {{% /col %}}
-{{% col class="border border-warning border-5 rounded flex-grow"%}}
+{{% col class="bg-warning-subtle border border-black border-3 rounded flex-grow" %}}
 #### `<ul>` - Unordered List
 Rappresenta una lista dove l'ordine degli elemento **non conta**. Uno stile predefinito mostra gli elementi affiancati da un "•".
 
@@ -674,7 +695,7 @@ Rappresenta una lista dove l'ordine degli elemento **non conta**. Uno stile pred
 </ul>
 ```
 {{% /col %}}
-{{% col class="border border-warning border-5 rounded flex-grow"%}}
+{{% col class="bg-warning-subtle border border-black border-3 rounded flex-grow" %}}
 #### `<ol>` - Ordered List
 Rappresenta una lista dove l'ordine degli elemento **conta**. Uno stile predefinito mostra gli elementi affiancati da un numero progressivo relativo alla loro posizione in lista.
 
