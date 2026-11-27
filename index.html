@@ -350,6 +350,26 @@
 </div>
 </div>
 </section><section>
+<h2 id="suddivisione-preliminare--block-level-vs-inline-level-elements">Suddivisione preliminare: <br> <strong>block-level</strong> vs. <strong>inline-level</strong> elements</h2>
+<p>I vari elementi con cui poter strutturare un documento HTML possono essere divisi in due macro-categorie:</p>
+<div class="container-fluid m-0 p-0">
+    <div class="row gap-3"><div class="col bg-warning-subtle border border-2 border-black rounded-5 pb-5 px-5 pt-3"><h4 id="elementi-block-level">Elementi <strong>BLOCK-LEVEL</strong></h4>
+<p>Utilizzati per strutturare sezioni grandi, paragrafi o blocchi di contenuti.</p>
+<ul>
+<li><strong>by default</strong>: ogni elemento <em>manda a capo</em> il flusso degli elementi successivi</li>
+<li><code>&lt;p&gt;</code>, <code>&lt;h1&gt;</code>-<code>&lt;h6&gt;</code>, <code>&lt;div&gt;</code>, <code>&lt;ul&gt;</code></li>
+</ul>
+</div>
+<div class="col bg-warning-subtle border border-2 border-black rounded-5 pb-5 px-5 pt-3"><h4 id="elementi-inline-level">Elementi <strong>INLINE-LEVEL</strong></h4>
+<p>Utilizzati per rivestire del testo, caratteri e aggiungere significato semantico.</p>
+<ul>
+<li><strong>by default</strong>: ogni elemento di questa categoria <em>mantiene intatto</em> il flusso degli elementi successivi</li>
+<li><code>&lt;span&gt;</code>, <code>&lt;a&gt;</code>, <code>&lt;em&gt;</code>, <code>&lt;strong&gt;</code></li>
+</ul>
+</div>
+</div>
+</div>
+</section><section>
 <h3 id="p---basic-html--1"><code>&lt;p&gt;</code> - Basic HTML / 1</h3>
 <p>Con il tag <code>&lt;p&gt;</code> rappresentiamo un <strong>paragrafo</strong> (<em>p — paragraph</em>, in inglese)</p>
 <ul>
@@ -551,10 +571,10 @@
 <p>Con <code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code> (esisterebbe anche <code>&lt;dl&gt;</code>, qui non approfondito) rappresentiamo delle liste di elementi <strong>semanticamente</strong> correlati.</p>
 <br>
 <div class="container-fluid m-0 p-0">
-    <div class="row d-flex gap-2"><div class="col border border-warning border-5 rounded flex-grow"><h4 id="li---list-item"><code>&lt;li&gt;</code> - List Item</h4>
+    <div class="row d-flex gap-2"><div class="col bg-warning-subtle border border-black border-3 rounded flex-grow"><h4 id="li---list-item"><code>&lt;li&gt;</code> - List Item</h4>
 <p>Singolo elemento di una lista. Va sempre usato come figlio diretto di un tag <code>&lt;ul&gt;</code>/<code>&lt;ol&gt;</code>.</p>
 </div>
-<div class="col border border-warning border-5 rounded flex-grow"><h4 id="ul---unordered-list"><code>&lt;ul&gt;</code> - Unordered List</h4>
+<div class="col bg-warning-subtle border border-black border-3 rounded flex-grow"><h4 id="ul---unordered-list"><code>&lt;ul&gt;</code> - Unordered List</h4>
 <p>Rappresenta una lista dove l’ordine degli elemento <strong>non conta</strong>. Uno stile predefinito mostra gli elementi affiancati da un “•”.</p>
 <div class="highlight"><pre tabindex="0" style="color:#e2e4e5;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;display:grid;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1</span><span>&lt;<span style="color:#ff6ac1">h2</span>&gt;ToDo List&lt;/<span style="color:#ff6ac1">h2</span>&gt;
 </span></span><span style="display:flex; background-color:#3d3f4a"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2</span><span>&lt;<span style="color:#ff6ac1">ul</span>&gt;
@@ -563,7 +583,7 @@
 </span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">5</span><span>  &lt;<span style="color:#ff6ac1">li</span>&gt;Work&lt;/<span style="color:#ff6ac1">li</span>&gt;
 </span></span><span style="display:flex; background-color:#3d3f4a"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">6</span><span>&lt;/<span style="color:#ff6ac1">ul</span>&gt;
 </span></span></code></pre></div></div>
-<div class="col border border-warning border-5 rounded flex-grow"><h4 id="ol---ordered-list"><code>&lt;ol&gt;</code> - Ordered List</h4>
+<div class="col bg-warning-subtle border border-black border-3 rounded flex-grow"><h4 id="ol---ordered-list"><code>&lt;ol&gt;</code> - Ordered List</h4>
 <p>Rappresenta una lista dove l’ordine degli elemento <strong>conta</strong>. Uno stile predefinito mostra gli elementi affiancati da un numero progressivo relativo alla loro posizione in lista.</p>
 <div class="highlight"><pre tabindex="0" style="color:#e2e4e5;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;display:grid;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1</span><span>&lt;<span style="color:#ff6ac1">h2</span>&gt;ToDo List&lt;/<span style="color:#ff6ac1">h2</span>&gt;
 </span></span><span style="display:flex; background-color:#3d3f4a"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2</span><span>&lt;<span style="color:#ff6ac1">ol</span>&gt;
